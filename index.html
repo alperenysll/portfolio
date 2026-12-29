@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alperen Yeşil — Yazılım &amp; Oyun Geliştirici</title>
+  <meta
+    name="description"
+    content="Alperen Yeşil — Yazılım & Oyun Geliştirici. Examo kurucu ortağı, Unity & C# oyun geliştiricisi, ÇOMÜ Oyun Geliştirme ve Programlama öğrencisi."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">İçeriğe geç</a>
+
+  <!-- STICKY UTILITY BAR -->
+  <nav class="topbar" aria-label="Primary navigation">
+    <div class="topbar-inner">
+      <a class="brand-mark" href="#top" aria-label="Alperen Yeşil">
+        <span class="brand-mono">AY</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-sub" data-i18n="navPortfolio">Portfolyo</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#ozet"><span class="nav-idx">01</span><span data-i18n="navSummary">Özet</span></a></li>
+        <li><a href="#projeler"><span class="nav-idx">02</span><span data-i18n="navProjects">Projeler</span></a></li>
+        <li><a href="#yigin"><span class="nav-idx">03</span><span data-i18n="navStack">Teknik Yığın</span></a></li>
+        <li><a href="#egitim"><span class="nav-idx">04</span><span data-i18n="navEducation">Eğitim</span></a></li>
+        <li><a href="#iletisim"><span class="nav-idx">06</span><span data-i18n="navContact">İletişim</span></a></li>
+      </ul>
+
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Dil seçimi">
+          <button type="button" class="lang-btn is-active" data-lang="tr" aria-pressed="true">TR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a
+          id="topbar-cv-link"
+          class="cv-download-btn"
+          href="assets/Alperen_Yesil_CV_TR.pdf"
+          target="_blank"
+          rel="noopener"
+        >
+          <span data-i18n="downloadCvShort">CV PDF</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" class="sheet">
+    <!-- MASTHEAD -->
+    <header id="top" class="masthead">
+      <div class="identity">
+        <div class="availability-row">
+          <span class="status-badge status-availability">
+            <span class="status-dot dot-live dot-pulse" aria-hidden="true"></span>
+            <span data-i18n="availability">Staj &amp; Junior rollere açık</span>
+          </span>
+        </div>
+        <h1 class="name">Alperen Yeşil</h1>
+        <div class="headline-row">
+          <span class="role" data-i18n="role">Yazılım &amp; Oyun Geliştirici</span>
+          <span class="location-pill">Çanakkale, TR</span>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <a href="mailto:alperen2006.ay@gmail.com">alperen2006.ay@gmail.com</a>
+          <button
+            type="button"
+            class="copy-chip"
+            data-copy="alperen2006.ay@gmail.com"
+            data-i18n-aria="copyEmailAria"
+            aria-label="E-posta adresini kopyala"
+            title="Kopyala"
+          >
+            <span data-i18n="copyBtn">Kopyala</span>
+          </button>
+        </div>
+        <div class="contact-item">
+          <a href="tel:+905445845075">+90 544 584 50 75</a>
+        </div>
+        <div class="contact-item">
+          <a href="https://github.com/swaggeriswell" target="_blank" rel="noopener">github.com/swaggeriswell ↗</a>
+        </div>
+        <div class="contact-item">
+          <a href="https://www.linkedin.com/in/alperenyesill" target="_blank" rel="noopener">linkedin.com/in/alperenyesill ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- 01 ÖZET -->
+    <section id="ozet" class="band">
+      <h2 class="band-label">
+        <span class="band-index">01</span><span data-i18n="bandSummary">Özet</span>
+      </h2>
+      <div class="band-body">
+        <p class="profile-text" data-i18n-html="summaryHtml">
+          ÇOMÜ Oyun Geliştirme ve Programlama 1. sınıf öğrencisi. Ekiple birlikte <strong>examo.com.tr</strong> çevrimiçi sınav hazırlık platformunu kurup yayına aldı; paralelinde <strong>Unity ve C#</strong> ile çok oyunculu parti oyunu geliştiriyor. Web geliştirme, yapay zekâ araçları ve oyun programlama kesişiminde çalışan, staj ve junior rollere açık geliştirici.
+        </p>
+
+        <div class="focus-strip">
+          <div class="focus-col">
+            <h3 class="focus-title" data-i18n="focusWebTitle">Web &amp; Bulut</h3>
+            <p class="focus-desc" data-i18n="focusWebDesc">
+              Kurulum gerektirmeyen tarayıcı uygulamaları, duyarlı arayüzler ve Cloudflare üzerinde hızlı yayın akışları.
+            </p>
+          </div>
+          <div class="focus-col">
+            <h3 class="focus-title" data-i18n="focusGameTitle">Oyun Programlama</h3>
+            <p class="focus-desc" data-i18n="focusGameDesc">
+              Unity ve C# ile modüler oyun döngüsü, karakter kontrolü, tur/skor sistemleri ve Blender 3D varlık entegrasyonu.
+            </p>
+          </div>
+          <div class="focus-col">
+            <h3 class="focus-title" data-i18n="focusAiTitle">Yapay Zekâ Akışları</h3>
+            <p class="focus-desc" data-i18n="focusAiDesc">
+              Gemini AI ve Codex araçlarıyla çalışma koçu özellikleri ve hızlı ürün iterasyon döngüleri.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 PROJELER -->
+    <section id="projeler" class="band">
+      <h2 class="band-label">
+        <span class="band-index">02</span><span data-i18n="bandProjects">Projeler</span>
+      </h2>
+      <div class="band-body">
+        <!-- PROJECT 1: EXAMO -->
+        <article id="project-examo" class="project" data-project="examo">
+          <div class="project-top">
+            <div class="project-id">
+              <h3 class="project-name">
+                <a href="https://examo.com.tr" target="_blank" rel="noopener">Examo</a>
+              </h3>
+              <span class="project-role" data-i18n="examoRole">Kurucu Ortak &amp; Geliştirici</span>
+              <a class="project-url" href="https://examo.com.tr" target="_blank" rel="noopener">examo.com.tr ↗</a>
+            </div>
+            <span class="status-badge">
+              <span class="status-dot dot-live" aria-hidden="true"></span>
+              <span data-i18n="statusLive">Yayında</span>
+            </span>
+          </div>
+
+          <p class="project-lead" data-i18n="examoLead">
+            KPSS, YKS, LGS, DGS ve YDS adayları için geliştirilen tarayıcı tabanlı sınav hazırlık platformu (ekip girişimi).
+          </p>
+
+          <ul class="bullets" data-i18n-list="examoBullets">
+            <li>Gerçek sınav süresine göre çalışan deneme simülatörü, optik karne değerlendirme ve konu bazlı analiz arayüzlerinin geliştirilmesinde görev aldı.</li>
+            <li>Otomatik hata defteri, aralıklı tekrarlı hafıza kartları, Pomodoro odaklanma aracı ve yazdırılabilir PDF kitapçık üretimi modüllerinin yapımına katkı sağladı.</li>
+            <li>Yapay zekâ destekli çalışma koçu özellikleri ve hızlı geliştirme döngülerinde <strong>Gemini</strong> ve <strong>Codex</strong> iş akışlarını kullandı.</li>
+            <li>Kurulum gerektirmeden masaüstü, tablet ve mobilde çalışan web yapısının <strong>Cloudflare</strong> üzerinde yayına alınmasını destekledi.</li>
+          </ul>
+
+          <!-- INTERACTIVE EXAMO WORKBENCH -->
+          <div class="showcase-box" aria-label="Examo etkileşimli modül önizlemesi">
+            <div class="showcase-head">
+              <div class="showcase-tabs" role="tablist" aria-label="Examo modülleri">
+                <button
+                  type="button"
+                  class="showcase-tab is-active"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="examo-panel-optic"
+                  data-examo-tab="optic"
+                  data-i18n="tabOptic"
+                >
+                  Optik Simülatör
+                </button>
+                <button
+                  type="button"
+                  class="showcase-tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="examo-panel-flash"
+                  data-examo-tab="flash"
+                  data-i18n="tabFlash"
+                >
+                  Hata Defteri &amp; Kartlar
+                </button>
+                <button
+                  type="button"
+                  class="showcase-tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="examo-panel-coach"
+                  data-examo-tab="coach"
+                  data-i18n="tabCoach"
+                >
+                  AI Koç &amp; PDF
+                </button>
+              </div>
+              <span class="showcase-meta">examo.com.tr · <span data-i18n="interactiveDemo">Etkileşimli Önizleme</span></span>
+            </div>
+
+            <!-- Panel 1: Optical Sheet & Timer -->
+            <div id="examo-panel-optic" class="showcase-panel is-active" role="tabpanel">
+              <div class="optic-layout">
+                <div class="optic-sheet">
+                  <div class="optic-header">
+                    <span class="mono-label" data-i18n="opticTitle">MİNİ OPTİK FORM (5 SORU)</span>
+                    <div class="timer-pill">
+                      <span id="examo-timer">25:00</span>
+                      <button type="button" id="examo-timer-toggle" class="mini-btn" data-i18n="timerStart">Başlat</button>
+                    </div>
+                  </div>
+                  <div id="optic-rows" class="optic-rows"></div>
+                  <div class="optic-actions">
+                    <button type="button" id="optic-grade-btn" class="solid-btn" data-i18n="opticGrade">Karneyi Değerlendir</button>
+                    <button type="button" id="optic-reset-btn" class="ghost-btn" data-i18n="opticReset">Temizle</button>
+                  </div>
+                </div>
+
+                <div class="optic-report">
+                  <span class="mono-label" data-i18n="opticReportTitle">OPTİK KARNE ANALİZİ</span>
+                  <div class="metric-row">
+                    <div class="metric-cell">
+                      <span class="metric-key" data-i18n="metricCorrect">Doğru</span>
+                      <strong id="metric-correct" class="metric-val">—</strong>
+                    </div>
+                    <div class="metric-cell">
+                      <span class="metric-key" data-i18n="metricWrong">Yanlış</span>
+                      <strong id="metric-wrong" class="metric-val">—</strong>
+                    </div>
+                    <div class="metric-cell">
+                      <span class="metric-key" data-i18n="metricNet">Net</span>
+                      <strong id="metric-net" class="metric-val">—</strong>
+                    </div>
+                  </div>
+                  <div id="topic-bars" class="topic-bars"></div>
+                  <p id="optic-hint" class="micro-note" data-i18n="opticHint">
+                    Şıkları işaretleyip “Karneyi Değerlendir”e basarak konu bazlı net hesabını test edin.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Mistake Log & Spaced Repetition Flashcard -->
+            <div id="examo-panel-flash" class="showcase-panel" role="tabpanel" hidden>
+              <div class="flash-layout">
+                <div class="flashcard-wrap">
+                  <div class="flashcard-head">
+                    <span class="mono-label" data-i18n="flashLabel">ARALIKLI TEKRAR KARTI</span>
+                    <span id="flash-counter" class="mono-muted">1 / 3</span>
+                  </div>
+                  <button type="button" id="flashcard-btn" class="flashcard" aria-pressed="false">
+                    <span id="flash-side-tag" class="flash-side-tag">SORU</span>
+                    <span id="flash-text" class="flash-text"></span>
+                    <span class="flash-hint" data-i18n="flashFlipHint">Cevabı görmek için tıklayın</span>
+                  </button>
+                  <div class="flash-controls">
+                    <button type="button" id="flash-prev" class="ghost-btn" data-i18n="prevBtn">Önceki</button>
+                    <button type="button" id="flash-next" class="solid-btn" data-i18n="nextBtn">Sonraki Kart</button>
+                  </div>
+                </div>
+
+                <div class="mistake-list-wrap">
+                  <span class="mono-label" data-i18n="mistakeLogTitle">OTOMATİK HATA DEFTERİ</span>
+                  <ul id="mistake-list" class="mistake-list"></ul>
+                  <p class="micro-note" data-i18n="mistakeHint">
+                    Durum değiştirmek için kayıtların üzerine tıklayın.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: AI Coach & PDF Booklet -->
+            <div id="examo-panel-coach" class="showcase-panel" role="tabpanel" hidden>
+              <div class="coach-grid">
+                <div class="coach-card">
+                  <span class="mono-label" data-i18n="coachFlowLabel">GEMINI &amp; CODEX İŞ AKIŞI</span>
+                  <p class="coach-text" data-i18n="coachDesc">
+                    Optik karne ve hata defterindeki yanlış konulara göre çalışma önceliği çıkaran yapay zekâ destekli koç ve hızlı geliştirme döngüsü.
+                  </p>
+                  <div class="coach-steps">
+                    <div class="coach-step">
+                      <span class="mono-idx">01</span>
+                      <span data-i18n="coachStep1">Süre takipli deneme &amp; optik değerlendirme</span>
+                    </div>
+                    <div class="coach-step">
+                      <span class="mono-idx">02</span>
+                      <span data-i18n="coachStep2">Zayıf konuların otomatik hata defterine aktarımı</span>
+                    </div>
+                    <div class="coach-step">
+                      <span class="mono-idx">03</span>
+                      <span data-i18n="coachStep3">Yazdırılabilir PDF tekrar kitapçığı üretimi</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="coach-card">
+                  <span class="mono-label" data-i18n="deployLabel">BULUT &amp; ERİŞİM MİMARİSİ</span>
+                  <div class="spec-list">
+                    <div class="spec-row">
+                      <span data-i18n="specExamsKey">Sınav Kapsamı</span>
+                      <strong>KPSS, YKS, LGS, DGS, YDS</strong>
+                    </div>
+                    <div class="spec-row">
+                      <span data-i18n="specPlatformKey">Çalışma Ortamı</span>
+                      <strong data-i18n="specPlatformVal">Masaüstü, Tablet, Mobil (Tarayıcı)</strong>
+                    </div>
+                    <div class="spec-row">
+                      <span data-i18n="specHostKey">Yayın Altyapısı</span>
+                      <strong>Cloudflare</strong>
+                    </div>
+                    <div class="spec-row">
+                      <span data-i18n="specInstallKey">Kurulum</span>
+                      <strong data-i18n="specInstallVal">Gerektirmez</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="showcase-foot">
+              <span class="micro-note" data-i18n="examoDemoNote">
+                Bu alan, Examo’daki gerçek modül mimarisini göstermek için hazırlanmış hafif bir tarayıcı prototipidir.
+              </span>
+              <a class="inline-action" href="https://examo.com.tr" target="_blank" rel="noopener">
+                <span data-i18n="visitExamo">examo.com.tr adresini aç</span> ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <button type="button" class="tag tag-btn" data-tech="JavaScript">JavaScript</button>
+            <button type="button" class="tag tag-btn" data-tech="HTML5">HTML5</button>
+            <button type="button" class="tag tag-btn" data-tech="CSS3">CSS3</button>
+            <button type="button" class="tag tag-btn" data-tech="Cloudflare">Cloudflare</button>
+            <button type="button" class="tag tag-btn" data-tech="Gemini AI">Gemini AI</button>
+            <button type="button" class="tag tag-btn" data-tech="Codex">Codex</button>
+            <button type="button" class="tag tag-btn" data-tech="GitHub">GitHub</button>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: BUNCH OF WEIRDOSE -->
+        <article id="project-weirdose" class="project" data-project="weirdose">
+          <div class="project-top">
+            <div class="project-id">
+              <h3 class="project-name">Bunch Of Weirdose</h3>
+              <span class="project-role" data-i18n="weirdoseRole">Oyun Geliştirici</span>
+            </div>
+            <span class="status-badge">
+              <span class="status-dot dot-dev" aria-hidden="true"></span>
+              <span data-i18n="statusDev">Geliştirme</span>
+            </span>
+          </div>
+
+          <p class="project-lead" data-i18n-html="weirdoseLeadHtml">
+            <em>Party Panic</em> tarzında, hızlı tempolu ve rekabetçi mini oyunlardan oluşan parti oyunu (yayın öncesi).
+          </p>
+
+          <ul class="bullets" data-i18n-list="weirdoseBullets">
+            <li><strong>Unity ve C#</strong> ile modüler oyun döngüsü, karakter kontrolleri, mini oyun kuralları, tur/skor yönetimi ve UI sistemlerini kodluyor.</li>
+            <li>Oyun içi 3D prototip ve sahne varlıklarını <strong>Blender</strong> ile modelleyip Unity içine entegre ediyor.</li>
+            <li>Oynanış hissi, tekrar oynanabilirlik ve sahne performansı üzerine odaklanarak ilk oynanabilir sürüme hazırlıyor.</li>
+          </ul>
+
+          <!-- INTERACTIVE MINI-GAME LOOP PROTOTYPE -->
+          <div class="showcase-box" aria-label="Bunch Of Weirdose oynanabilir mini oyun döngüsü prototipi">
+            <div class="showcase-head">
+              <div class="telemetry-strip">
+                <span class="telemetry-pill">STATE: <strong id="game-state">LOBBY</strong></span>
+                <span class="telemetry-pill">SCORE: <strong id="game-score">00</strong></span>
+                <span class="telemetry-pill">BEST: <strong id="game-best">00</strong></span>
+                <span class="telemetry-pill">TIME: <strong id="game-time">20.0s</strong></span>
+              </div>
+              <div class="game-head-actions">
+                <button type="button" id="game-start-btn" class="mini-btn mini-btn-solid" data-i18n="gameStart">Turu Başlat</button>
+              </div>
+            </div>
+
+            <div class="arena-wrap">
+              <canvas
+                id="game-canvas"
+                width="760"
+                height="260"
+                aria-label="Oynanabilir mini oyun arenası"
+              ></canvas>
+              <div id="game-overlay" class="game-overlay">
+                <p id="game-overlay-title" class="game-overlay-title" data-i18n="gameReadyTitle">
+                  Mini Oyun Döngüsü Prototipi
+                </p>
+                <p id="game-overlay-sub" class="game-overlay-sub" data-i18n="gameReadySub">
+                  WASD / Ok tuşları veya fare/dokunma ile hareket edin. Yeşil puanları toplayın, hareketli engellerden kaçının.
+                </p>
+                <button type="button" id="game-overlay-btn" class="solid-btn" data-i18n="gameStart">Turu Başlat</button>
+              </div>
+            </div>
+
+            <div class="arch-strip">
+              <div class="arch-cell">
+                <span class="mono-code">RoundManager.cs</span>
+                <p data-i18n="archLoop">Modüler tur akışı (Lobby → Countdown → Active → Scoreboard)</p>
+              </div>
+              <div class="arch-cell">
+                <span class="mono-code">PlayerController.cs</span>
+                <p data-i18n="archCtrl">Tepkisel hareket, çarpışma algılama ve oynanış hissi</p>
+              </div>
+              <div class="arch-cell">
+                <span class="mono-code">Blender → Unity</span>
+                <p data-i18n="archArt">Düşük poligonlu 3D prototip ve sahne varlık entegrasyonu</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <button type="button" class="tag tag-btn" data-tech="Unity">Unity</button>
+            <button type="button" class="tag tag-btn" data-tech="C#">C#</button>
+            <button type="button" class="tag tag-btn" data-tech="Blender">Blender</button>
+            <button type="button" class="tag tag-btn" data-tech="GitHub">GitHub</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 TEKNİK YIĞIN -->
+    <section id="yigin" class="band">
+      <h2 class="band-label">
+        <span class="band-index">03</span><span data-i18n="bandStack">Teknik Yığın</span>
+      </h2>
+      <div class="band-body">
+        <div class="stack-grid">
+          <div class="stack-group">
+            <h3 class="stack-cat" data-i18n="stackCatLang">Programlama Dilleri</h3>
+            <div class="tag-row">
+              <button type="button" class="tag tag-btn" data-tech="C#">C#</button>
+              <button type="button" class="tag tag-btn" data-tech="JavaScript">JavaScript</button>
+              <button type="button" class="tag tag-btn" data-tech="Python">Python</button>
+              <button type="button" class="tag tag-btn" data-tech="HTML5">HTML5</button>
+              <button type="button" class="tag tag-btn" data-tech="CSS3">CSS3</button>
+            </div>
+          </div>
+
+          <div class="stack-group">
+            <h3 class="stack-cat" data-i18n="stackCatEngines">Oyun Motorları &amp; 3D</h3>
+            <div class="tag-row">
+              <button type="button" class="tag tag-btn" data-tech="Unity">Unity</button>
+              <button type="button" class="tag tag-btn" data-tech="Godot">Godot</button>
+              <button type="button" class="tag tag-btn" data-tech="Blender">Blender</button>
+            </div>
+          </div>
+
+          <div class="stack-group">
+            <h3 class="stack-cat" data-i18n="stackCatWeb">Web, Bulut &amp; Yapay Zekâ</h3>
+            <div class="tag-row">
+              <button type="button" class="tag tag-btn" data-tech="Cloudflare">Cloudflare</button>
+              <button type="button" class="tag tag-btn" data-tech="Gemini AI">Gemini AI</button>
+              <button type="button" class="tag tag-btn" data-tech="Codex">Codex</button>
+            </div>
+          </div>
+
+          <div class="stack-group">
+            <h3 class="stack-cat" data-i18n="stackCatVcs">Versiyon Kontrol &amp; Araçlar</h3>
+            <div class="tag-row">
+              <button type="button" class="tag tag-btn" data-tech="Git">Git</button>
+              <button type="button" class="tag tag-btn" data-tech="GitHub">GitHub</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contextual Stack Detail Drawer -->
+        <div id="stack-inspector" class="stack-inspector" aria-live="polite">
+          <div class="inspector-head">
+            <span id="inspector-tech" class="mono-code">C#</span>
+            <span id="inspector-projects" class="inspector-projects"></span>
+          </div>
+          <p id="inspector-desc" class="inspector-desc"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 EĞİTİM -->
+    <section id="egitim" class="band">
+      <h2 class="band-label">
+        <span class="band-index">04</span><span data-i18n="bandEducation">Eğitim</span>
+      </h2>
+      <div class="band-body">
+        <div class="edu-block">
+          <div class="edu-top">
+            <h3 class="edu-school" data-i18n="eduSchool">Çanakkale Onsekiz Mart Üniversitesi</h3>
+            <span class="edu-date" data-i18n="eduDate">2026 – 2028 (Beklenen)</span>
+          </div>
+          <p class="edu-program" data-i18n="eduProgram">Oyun Geliştirme ve Programlama — Önlisans (1. Sınıf)</p>
+          <p class="edu-note" data-i18n="eduNote">
+            Oyun programlama, nesne yönelimli programlama (C#), algoritma temelleri ve 3D modelleme.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 DİLLER -->
+    <section id="diller" class="band">
+      <h2 class="band-label">
+        <span class="band-index">05</span><span data-i18n="bandLanguages">Diller</span>
+      </h2>
+      <div class="band-body">
+        <div class="lang-cards">
+          <div class="lang-card">
+            <div class="lang-card-top">
+              <span class="lang-name" data-i18n="langTr">Türkçe</span>
+              <span class="lang-level" data-i18n="levelNative">Anadil</span>
+            </div>
+            <div class="level-bars" aria-hidden="true">
+              <span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span>
+              <span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span>
+            </div>
+          </div>
+
+          <div class="lang-card">
+            <div class="lang-card-top">
+              <span class="lang-name" data-i18n="langEn">İngilizce</span>
+              <span class="lang-level">B2</span>
+            </div>
+            <div class="level-bars" aria-hidden="true">
+              <span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span>
+              <span class="is-filled"></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="lang-card">
+            <div class="lang-card-top">
+              <span class="lang-name" data-i18n="langDe">Almanca</span>
+              <span class="lang-level">A2</span>
+            </div>
+            <div class="level-bars" aria-hidden="true">
+              <span class="is-filled"></span><span class="is-filled"></span><span></span>
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 İLETİŞİM & CV -->
+    <section id="iletisim" class="band">
+      <h2 class="band-label">
+        <span class="band-index">06</span><span data-i18n="bandContact">İletişim</span>
+      </h2>
+      <div class="band-body">
+        <div class="contact-panel">
+          <div class="contact-direct">
+            <p class="contact-intro" data-i18n="contactIntro">
+              Staj, junior geliştirici rolleri, oyun projeleri veya teknik iş birlikleri için doğrudan ulaşabilirsiniz.
+            </p>
+            <div class="contact-rows">
+              <div class="contact-row">
+                <span class="mono-label" data-i18n="labelEmail">E-POSTA</span>
+                <div class="contact-row-val">
+                  <a href="mailto:alperen2006.ay@gmail.com">alperen2006.ay@gmail.com</a>
+                  <button type="button" class="copy-chip" data-copy="alperen2006.ay@gmail.com">
+                    <span data-i18n="copyBtn">Kopyala</span>
+                  </button>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="mono-label" data-i18n="labelPhone">TELEFON</span>
+                <div class="contact-row-val">
+                  <a href="tel:+905445845075">+90 544 584 50 75</a>
+                  <button type="button" class="copy-chip" data-copy="+90 544 584 50 75">
+                    <span data-i18n="copyBtn">Kopyala</span>
+                  </button>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="mono-label">GITHUB</span>
+                <div class="contact-row-val">
+                  <a href="https://github.com/swaggeriswell" target="_blank" rel="noopener">github.com/swaggeriswell ↗</a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="mono-label">LINKEDIN</span>
+                <div class="contact-row-val">
+                  <a href="https://www.linkedin.com/in/alperenyesill" target="_blank" rel="noopener">linkedin.com/in/alperenyesill ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cv-box">
+            <span class="mono-label" data-i18n="cvBoxLabel">ÖZGEÇMİŞ DOSYALARI</span>
+            <p class="cv-box-desc" data-i18n="cvBoxDesc">
+              Bu portfolyo ile aynı tasarım dilinde hazırlanmış güncel PDF özgeçmişler.
+            </p>
+            <div class="cv-links">
+              <a class="cv-card-link" href="assets/Alperen_Yesil_CV_TR.pdf" target="_blank" rel="noopener">
+                <div>
+                  <strong>Alperen_Yesil_CV_TR.pdf</strong>
+                  <span data-i18n="cvTrSub">Türkçe · A4 Tek Sayfa</span>
+                </div>
+                <span class="mono-muted">PDF ↗</span>
+              </a>
+              <a class="cv-card-link" href="assets/Alperen_Yesil_CV_EN.pdf" target="_blank" rel="noopener">
+                <div>
+                  <strong>Alperen_Yesil_CV_EN.pdf</strong>
+                  <span data-i18n="cvEnSub">English · A4 Single Page</span>
+                </div>
+                <span class="mono-muted">PDF ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="sheet-footer">
+      <span>Alperen Yeşil · Çanakkale, TR</span>
+      <span class="mono-muted">HTML5 · CSS3 · Vanilla JS</span>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
